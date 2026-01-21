@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0004
 
-This Service Agreement (the 'Agreement') is entered into on 2023-08-22
-between PayPal Holdings Inc. ('Party A'), represented by David Wilson,
-and Intel Corporation ('Party B'), represented by Christopher Harris.
+This Service Agreement (the 'Agreement') is entered into on 2024-12-24
+between NVIDIA Corporation ('Party A'), represented by Jennifer Martinez,
+and Apple Inc. ('Party B'), represented by Michelle Robinson.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $250,000 for services rendered.
+Party A shall pay Party B a total fee of $75,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-08-22 and continue until 2025-03-09
-unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
+This Agreement shall commence on 2024-12-24 and continue until 2025-11-24
+unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: PayPal Holdings Inc.
-By: David Wilson
-Date: 2023-08-22
+Party A: NVIDIA Corporation
+By: Jennifer Martinez
+Date: 2024-12-24
 
-Party B: Intel Corporation
-By: Christopher Harris
-Date: 2023-08-22
+Party B: Apple Inc.
+By: Michelle Robinson
+Date: 2024-12-24
