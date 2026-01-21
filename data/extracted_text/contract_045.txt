@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0045
 
-This Service Agreement (the 'Agreement') is entered into on 2023-05-08
-between PayPal Holdings Inc. ('Party A'), represented by Emily Davis,
-and IBM Corporation ('Party B'), represented by Amanda White.
+This Service Agreement (the 'Agreement') is entered into on 2024-02-16
+between Amazon.com Inc. ('Party A'), represented by James Brown,
+and Oracle Corporation ('Party B'), represented by Maria Garcia.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -18,8 +18,8 @@ Party A shall pay Party B a total fee of $1,000,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-05-08 and continue until 2025-05-22
-unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
+This Agreement shall commence on 2024-02-16 and continue until 2025-11-17
+unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: PayPal Holdings Inc.
-By: Emily Davis
-Date: 2023-05-08
+Party A: Amazon.com Inc.
+By: James Brown
+Date: 2024-02-16
 
-Party B: IBM Corporation
-By: Amanda White
-Date: 2023-05-08
+Party B: Oracle Corporation
+By: Maria Garcia
+Date: 2024-02-16

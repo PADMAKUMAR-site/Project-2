@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0047
 
-This Service Agreement (the 'Agreement') is entered into on 2023-02-25
-between Oracle Corporation ('Party A'), represented by Jessica Miller,
-and Netflix Inc. ('Party B'), represented by Michelle Robinson.
+This Service Agreement (the 'Agreement') is entered into on 2024-08-06
+between Meta Platforms Inc. ('Party A'), represented by David Wilson,
+and Microsoft Corporation ('Party B'), represented by Thomas Lee.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $1,000,000 for services rendered.
+Party A shall pay Party B a total fee of $50,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-02-25 and continue until 2025-01-26
-unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
+This Agreement shall commence on 2024-08-06 and continue until 2025-10-07
+unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Oracle Corporation
-By: Jessica Miller
-Date: 2023-02-25
+Party A: Meta Platforms Inc.
+By: David Wilson
+Date: 2024-08-06
 
-Party B: Netflix Inc.
-By: Michelle Robinson
-Date: 2023-02-25
+Party B: Microsoft Corporation
+By: Thomas Lee
+Date: 2024-08-06

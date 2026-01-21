@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0033
 
-This Service Agreement (the 'Agreement') is entered into on 2024-03-08
-between Oracle Corporation ('Party A'), represented by Lisa Taylor,
-and Cisco Systems Inc. ('Party B'), represented by James Brown.
+This Service Agreement (the 'Agreement') is entered into on 2023-09-05
+between Apple Inc. ('Party A'), represented by John Smith,
+and Google LLC ('Party B'), represented by Sarah Johnson.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $200,000 for services rendered.
+Party A shall pay Party B a total fee of $750,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-03-08 and continue until 2026-08-02
-unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
+This Agreement shall commence on 2023-09-05 and continue until 2025-04-06
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Oracle Corporation
-By: Lisa Taylor
-Date: 2024-03-08
+Party A: Apple Inc.
+By: John Smith
+Date: 2023-09-05
 
-Party B: Cisco Systems Inc.
-By: James Brown
-Date: 2024-03-08
+Party B: Google LLC
+By: Sarah Johnson
+Date: 2023-09-05

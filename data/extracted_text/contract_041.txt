@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0041
 
-This Service Agreement (the 'Agreement') is entered into on 2023-02-22
-between Oracle Corporation ('Party A'), represented by Sarah Johnson,
-and Tesla Motors Inc. ('Party B'), represented by Michael Chen.
+This Service Agreement (the 'Agreement') is entered into on 2024-09-01
+between Google LLC ('Party A'), represented by Sarah Johnson,
+and Adobe Systems ('Party B'), represented by Christopher Harris.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $100,000 for services rendered.
+Party A shall pay Party B a total fee of $250,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-02-22 and continue until 2025-02-07
-unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
+This Agreement shall commence on 2024-09-01 and continue until 2026-04-15
+unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Oracle Corporation
+Party A: Google LLC
 By: Sarah Johnson
-Date: 2023-02-22
+Date: 2024-09-01
 
-Party B: Tesla Motors Inc.
-By: Michael Chen
-Date: 2023-02-22
+Party B: Adobe Systems
+By: Christopher Harris
+Date: 2024-09-01

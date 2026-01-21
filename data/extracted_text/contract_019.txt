@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0019
 
-This Service Agreement (the 'Agreement') is entered into on 2023-04-01
-between PayPal Holdings Inc. ('Party A'), represented by Lisa Taylor,
-and Netflix Inc. ('Party B'), represented by Amanda White.
+This Service Agreement (the 'Agreement') is entered into on 2024-08-21
+between Microsoft Corporation ('Party A'), represented by David Wilson,
+and PayPal Holdings Inc. ('Party B'), represented by Thomas Lee.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $75,000 for services rendered.
+Party A shall pay Party B a total fee of $250,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-04-01 and continue until 2026-05-26
-unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
+This Agreement shall commence on 2024-08-21 and continue until 2026-07-11
+unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: PayPal Holdings Inc.
-By: Lisa Taylor
-Date: 2023-04-01
+Party A: Microsoft Corporation
+By: David Wilson
+Date: 2024-08-21
 
-Party B: Netflix Inc.
-By: Amanda White
-Date: 2023-04-01
+Party B: PayPal Holdings Inc.
+By: Thomas Lee
+Date: 2024-08-21

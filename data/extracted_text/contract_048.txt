@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0048
 
-This Service Agreement (the 'Agreement') is entered into on 2024-08-09
-between Intel Corporation ('Party A'), represented by Jessica Miller,
-and Cisco Systems Inc. ('Party B'), represented by Robert Anderson.
+This Service Agreement (the 'Agreement') is entered into on 2024-12-11
+between Oracle Corporation ('Party A'), represented by Jessica Miller,
+and Intel Corporation ('Party B'), represented by Christopher Harris.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $200,000 for services rendered.
+Party A shall pay Party B a total fee of $100,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-08-09 and continue until 2026-12-10
-unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
+This Agreement shall commence on 2024-12-11 and continue until 2026-10-18
+unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Intel Corporation
+Party A: Oracle Corporation
 By: Jessica Miller
-Date: 2024-08-09
+Date: 2024-12-11
 
-Party B: Cisco Systems Inc.
-By: Robert Anderson
-Date: 2024-08-09
+Party B: Intel Corporation
+By: Christopher Harris
+Date: 2024-12-11

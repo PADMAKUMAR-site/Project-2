@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0015
 
-This Service Agreement (the 'Agreement') is entered into on 2023-01-18
-between Apple Inc. ('Party A'), represented by Jennifer Martinez,
-and Amazon.com Inc. ('Party B'), represented by Robert Anderson.
+This Service Agreement (the 'Agreement') is entered into on 2023-10-09
+between NVIDIA Corporation ('Party A'), represented by John Smith,
+and Oracle Corporation ('Party B'), represented by David Wilson.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $500,000 for services rendered.
+Party A shall pay Party B a total fee of $1,000,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-01-18 and continue until 2026-10-30
-unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
+This Agreement shall commence on 2023-10-09 and continue until 2025-05-08
+unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Apple Inc.
-By: Jennifer Martinez
-Date: 2023-01-18
+Party A: NVIDIA Corporation
+By: John Smith
+Date: 2023-10-09
 
-Party B: Amazon.com Inc.
-By: Robert Anderson
-Date: 2023-01-18
+Party B: Oracle Corporation
+By: David Wilson
+Date: 2023-10-09

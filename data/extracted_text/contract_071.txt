@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0071
 
-This Service Agreement (the 'Agreement') is entered into on 2023-12-16
-between Intel Corporation ('Party A'), represented by Jennifer Martinez,
-and NVIDIA Corporation ('Party B'), represented by Emily Davis.
+This Service Agreement (the 'Agreement') is entered into on 2023-08-04
+between Oracle Corporation ('Party A'), represented by Maria Garcia,
+and Adobe Systems ('Party B'), represented by Jessica Miller.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $100,000 for services rendered.
+Party A shall pay Party B a total fee of $200,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-12-16 and continue until 2026-11-07
-unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
+This Agreement shall commence on 2023-08-04 and continue until 2026-11-25
+unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Intel Corporation
-By: Jennifer Martinez
-Date: 2023-12-16
+Party A: Oracle Corporation
+By: Maria Garcia
+Date: 2023-08-04
 
-Party B: NVIDIA Corporation
-By: Emily Davis
-Date: 2023-12-16
+Party B: Adobe Systems
+By: Jessica Miller
+Date: 2023-08-04

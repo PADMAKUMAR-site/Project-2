@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0053
 
-This Service Agreement (the 'Agreement') is entered into on 2023-09-25
-between Cisco Systems Inc. ('Party A'), represented by Christopher Harris,
-and Intel Corporation ('Party B'), represented by Michael Chen.
+This Service Agreement (the 'Agreement') is entered into on 2023-06-18
+between IBM Corporation ('Party A'), represented by Michelle Robinson,
+and Oracle Corporation ('Party B'), represented by John Smith.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $50,000 for services rendered.
+Party A shall pay Party B a total fee of $100,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-09-25 and continue until 2025-06-19
-unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
+This Agreement shall commence on 2023-06-18 and continue until 2026-10-30
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Cisco Systems Inc.
-By: Christopher Harris
-Date: 2023-09-25
+Party A: IBM Corporation
+By: Michelle Robinson
+Date: 2023-06-18
 
-Party B: Intel Corporation
-By: Michael Chen
-Date: 2023-09-25
+Party B: Oracle Corporation
+By: John Smith
+Date: 2023-06-18

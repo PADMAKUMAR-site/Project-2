@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0098
 
-This Service Agreement (the 'Agreement') is entered into on 2024-08-06
-between PayPal Holdings Inc. ('Party A'), represented by Emily Davis,
-and IBM Corporation ('Party B'), represented by Maria Garcia.
+This Service Agreement (the 'Agreement') is entered into on 2024-12-02
+between Intel Corporation ('Party A'), represented by Sarah Johnson,
+and Apple Inc. ('Party B'), represented by Jessica Miller.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $250,000 for services rendered.
+Party A shall pay Party B a total fee of $100,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-08-06 and continue until 2026-11-11
-unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
+This Agreement shall commence on 2024-12-02 and continue until 2025-12-09
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: PayPal Holdings Inc.
-By: Emily Davis
-Date: 2024-08-06
+Party A: Intel Corporation
+By: Sarah Johnson
+Date: 2024-12-02
 
-Party B: IBM Corporation
-By: Maria Garcia
-Date: 2024-08-06
+Party B: Apple Inc.
+By: Jessica Miller
+Date: 2024-12-02

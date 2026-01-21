@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0072
 
-This Service Agreement (the 'Agreement') is entered into on 2024-01-21
-between IBM Corporation ('Party A'), represented by Amanda White,
-and Apple Inc. ('Party B'), represented by Thomas Lee.
+This Service Agreement (the 'Agreement') is entered into on 2024-06-05
+between IBM Corporation ('Party A'), represented by Jennifer Martinez,
+and Oracle Corporation ('Party B'), represented by Christopher Harris.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -18,8 +18,8 @@ Party A shall pay Party B a total fee of $150,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-01-21 and continue until 2025-08-04
-unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
+This Agreement shall commence on 2024-06-05 and continue until 2026-02-16
+unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -32,9 +32,9 @@ IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
 Party A: IBM Corporation
-By: Amanda White
-Date: 2024-01-21
+By: Jennifer Martinez
+Date: 2024-06-05
 
-Party B: Apple Inc.
-By: Thomas Lee
-Date: 2024-01-21
+Party B: Oracle Corporation
+By: Christopher Harris
+Date: 2024-06-05

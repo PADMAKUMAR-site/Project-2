@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0096
 
-This Service Agreement (the 'Agreement') is entered into on 2023-12-06
-between Tesla Motors Inc. ('Party A'), represented by Michael Chen,
-and Apple Inc. ('Party B'), represented by William Jones.
+This Service Agreement (the 'Agreement') is entered into on 2024-05-18
+between NVIDIA Corporation ('Party A'), represented by Thomas Lee,
+and Tesla Motors Inc. ('Party B'), represented by Maria Garcia.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,11 +14,11 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $500,000 for services rendered.
+Party A shall pay Party B a total fee of $75,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-12-06 and continue until 2025-08-26
+This Agreement shall commence on 2024-05-18 and continue until 2026-12-28
 unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Tesla Motors Inc.
-By: Michael Chen
-Date: 2023-12-06
+Party A: NVIDIA Corporation
+By: Thomas Lee
+Date: 2024-05-18
 
-Party B: Apple Inc.
-By: William Jones
-Date: 2023-12-06
+Party B: Tesla Motors Inc.
+By: Maria Garcia
+Date: 2024-05-18

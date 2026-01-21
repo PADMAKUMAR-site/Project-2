@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0093
 
-This Service Agreement (the 'Agreement') is entered into on 2023-04-29
-between Intel Corporation ('Party A'), represented by Jessica Miller,
-and PayPal Holdings Inc. ('Party B'), represented by Maria Garcia.
+This Service Agreement (the 'Agreement') is entered into on 2023-01-27
+between Google LLC ('Party A'), represented by Maria Garcia,
+and Adobe Systems ('Party B'), represented by Thomas Lee.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $150,000 for services rendered.
+Party A shall pay Party B a total fee of $75,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-04-29 and continue until 2026-10-26
-unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
+This Agreement shall commence on 2023-01-27 and continue until 2026-03-14
+unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Intel Corporation
-By: Jessica Miller
-Date: 2023-04-29
-
-Party B: PayPal Holdings Inc.
+Party A: Google LLC
 By: Maria Garcia
-Date: 2023-04-29
+Date: 2023-01-27
+
+Party B: Adobe Systems
+By: Thomas Lee
+Date: 2023-01-27

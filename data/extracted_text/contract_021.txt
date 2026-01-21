@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0021
 
-This Service Agreement (the 'Agreement') is entered into on 2023-12-17
-between Adobe Systems ('Party A'), represented by Jennifer Martinez,
-and PayPal Holdings Inc. ('Party B'), represented by Sarah Johnson.
+This Service Agreement (the 'Agreement') is entered into on 2024-09-08
+between Amazon.com Inc. ('Party A'), represented by Christopher Harris,
+and Tesla Motors Inc. ('Party B'), represented by Jennifer Martinez.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $200,000 for services rendered.
+Party A shall pay Party B a total fee of $150,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-12-17 and continue until 2026-02-11
-unless earlier terminated as provided herein. Either party has the right to terminate with 30 days advance written notice.
+This Agreement shall commence on 2024-09-08 and continue until 2026-11-27
+unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Adobe Systems
-By: Jennifer Martinez
-Date: 2023-12-17
+Party A: Amazon.com Inc.
+By: Christopher Harris
+Date: 2024-09-08
 
-Party B: PayPal Holdings Inc.
-By: Sarah Johnson
-Date: 2023-12-17
+Party B: Tesla Motors Inc.
+By: Jennifer Martinez
+Date: 2024-09-08

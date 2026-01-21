@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0011
 
-This Service Agreement (the 'Agreement') is entered into on 2024-04-24
-between Oracle Corporation ('Party A'), represented by James Brown,
-and Salesforce Inc. ('Party B'), represented by David Wilson.
+This Service Agreement (the 'Agreement') is entered into on 2024-05-06
+between Oracle Corporation ('Party A'), represented by David Wilson,
+and Microsoft Corporation ('Party B'), represented by Thomas Lee.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $1,000,000 for services rendered.
+Party A shall pay Party B a total fee of $50,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-04-24 and continue until 2025-08-23
-unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
+This Agreement shall commence on 2024-05-06 and continue until 2025-04-03
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -32,9 +32,9 @@ IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
 Party A: Oracle Corporation
-By: James Brown
-Date: 2024-04-24
-
-Party B: Salesforce Inc.
 By: David Wilson
-Date: 2024-04-24
+Date: 2024-05-06
+
+Party B: Microsoft Corporation
+By: Thomas Lee
+Date: 2024-05-06

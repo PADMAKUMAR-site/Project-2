@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0023
 
-This Service Agreement (the 'Agreement') is entered into on 2024-06-20
-between Meta Platforms Inc. ('Party A'), represented by James Brown,
-and Apple Inc. ('Party B'), represented by John Smith.
+This Service Agreement (the 'Agreement') is entered into on 2023-08-16
+between Tesla Motors Inc. ('Party A'), represented by David Wilson,
+and Amazon.com Inc. ('Party B'), represented by William Jones.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,11 +14,11 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $200,000 for services rendered.
+Party A shall pay Party B a total fee of $50,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-06-20 and continue until 2025-11-18
+This Agreement shall commence on 2023-08-16 and continue until 2025-08-06
 unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Meta Platforms Inc.
-By: James Brown
-Date: 2024-06-20
+Party A: Tesla Motors Inc.
+By: David Wilson
+Date: 2023-08-16
 
-Party B: Apple Inc.
-By: John Smith
-Date: 2024-06-20
+Party B: Amazon.com Inc.
+By: William Jones
+Date: 2023-08-16

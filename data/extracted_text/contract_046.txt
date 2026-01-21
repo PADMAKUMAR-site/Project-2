@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0046
 
-This Service Agreement (the 'Agreement') is entered into on 2024-11-27
-between Adobe Systems ('Party A'), represented by Sarah Johnson,
-and Netflix Inc. ('Party B'), represented by Robert Anderson.
+This Service Agreement (the 'Agreement') is entered into on 2024-03-04
+between NVIDIA Corporation ('Party A'), represented by Jennifer Martinez,
+and IBM Corporation ('Party B'), represented by David Wilson.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -18,8 +18,8 @@ Party A shall pay Party B a total fee of $75,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-11-27 and continue until 2025-04-17
-unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
+This Agreement shall commence on 2024-03-04 and continue until 2025-12-18
+unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Adobe Systems
-By: Sarah Johnson
-Date: 2024-11-27
+Party A: NVIDIA Corporation
+By: Jennifer Martinez
+Date: 2024-03-04
 
-Party B: Netflix Inc.
-By: Robert Anderson
-Date: 2024-11-27
+Party B: IBM Corporation
+By: David Wilson
+Date: 2024-03-04

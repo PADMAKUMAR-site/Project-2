@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0081
 
-This Service Agreement (the 'Agreement') is entered into on 2024-02-16
-between Netflix Inc. ('Party A'), represented by William Jones,
-and Meta Platforms Inc. ('Party B'), represented by John Smith.
+This Service Agreement (the 'Agreement') is entered into on 2024-06-24
+between Apple Inc. ('Party A'), represented by Michelle Robinson,
+and Meta Platforms Inc. ('Party B'), represented by Jessica Miller.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -18,8 +18,8 @@ Party A shall pay Party B a total fee of $100,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-02-16 and continue until 2026-06-26
-unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
+This Agreement shall commence on 2024-06-24 and continue until 2026-01-03
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Netflix Inc.
-By: William Jones
-Date: 2024-02-16
+Party A: Apple Inc.
+By: Michelle Robinson
+Date: 2024-06-24
 
 Party B: Meta Platforms Inc.
-By: John Smith
-Date: 2024-02-16
+By: Jessica Miller
+Date: 2024-06-24

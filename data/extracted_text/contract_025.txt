@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0025
 
-This Service Agreement (the 'Agreement') is entered into on 2024-09-18
-between Netflix Inc. ('Party A'), represented by Jessica Miller,
-and Amazon.com Inc. ('Party B'), represented by Amanda White.
+This Service Agreement (the 'Agreement') is entered into on 2024-02-08
+between Amazon.com Inc. ('Party A'), represented by John Smith,
+and Salesforce Inc. ('Party B'), represented by David Wilson.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $500,000 for services rendered.
+Party A shall pay Party B a total fee of $50,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-09-18 and continue until 2025-03-01
-unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
+This Agreement shall commence on 2024-02-08 and continue until 2026-05-08
+unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Netflix Inc.
-By: Jessica Miller
-Date: 2024-09-18
+Party A: Amazon.com Inc.
+By: John Smith
+Date: 2024-02-08
 
-Party B: Amazon.com Inc.
-By: Amanda White
-Date: 2024-09-18
+Party B: Salesforce Inc.
+By: David Wilson
+Date: 2024-02-08

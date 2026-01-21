@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0097
 
-This Service Agreement (the 'Agreement') is entered into on 2024-06-07
-between Intel Corporation ('Party A'), represented by Emily Davis,
-and Amazon.com Inc. ('Party B'), represented by Thomas Lee.
+This Service Agreement (the 'Agreement') is entered into on 2024-11-08
+between Apple Inc. ('Party A'), represented by Jessica Miller,
+and Tesla Motors Inc. ('Party B'), represented by William Jones.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $750,000 for services rendered.
+Party A shall pay Party B a total fee of $75,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-06-07 and continue until 2025-04-30
-unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
+This Agreement shall commence on 2024-11-08 and continue until 2026-02-06
+unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Intel Corporation
-By: Emily Davis
-Date: 2024-06-07
+Party A: Apple Inc.
+By: Jessica Miller
+Date: 2024-11-08
 
-Party B: Amazon.com Inc.
-By: Thomas Lee
-Date: 2024-06-07
+Party B: Tesla Motors Inc.
+By: William Jones
+Date: 2024-11-08

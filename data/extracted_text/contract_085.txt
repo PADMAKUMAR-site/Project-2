@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0085
 
-This Service Agreement (the 'Agreement') is entered into on 2024-04-03
-between Cisco Systems Inc. ('Party A'), represented by Emily Davis,
-and Amazon.com Inc. ('Party B'), represented by James Brown.
+This Service Agreement (the 'Agreement') is entered into on 2024-08-24
+between Microsoft Corporation ('Party A'), represented by John Smith,
+and Netflix Inc. ('Party B'), represented by Michael Chen.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,11 +14,11 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $250,000 for services rendered.
+Party A shall pay Party B a total fee of $75,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-04-03 and continue until 2025-07-09
+This Agreement shall commence on 2024-08-24 and continue until 2025-07-14
 unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Cisco Systems Inc.
-By: Emily Davis
-Date: 2024-04-03
+Party A: Microsoft Corporation
+By: John Smith
+Date: 2024-08-24
 
-Party B: Amazon.com Inc.
-By: James Brown
-Date: 2024-04-03
+Party B: Netflix Inc.
+By: Michael Chen
+Date: 2024-08-24

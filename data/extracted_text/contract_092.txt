@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0092
 
-This Service Agreement (the 'Agreement') is entered into on 2023-01-30
-between Tesla Motors Inc. ('Party A'), represented by Jessica Miller,
-and Amazon.com Inc. ('Party B'), represented by James Brown.
+This Service Agreement (the 'Agreement') is entered into on 2023-02-22
+between IBM Corporation ('Party A'), represented by Christopher Harris,
+and Google LLC ('Party B'), represented by Michael Chen.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $50,000 for services rendered.
+Party A shall pay Party B a total fee of $750,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-01-30 and continue until 2025-05-29
-unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
+This Agreement shall commence on 2023-02-22 and continue until 2026-05-23
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Tesla Motors Inc.
-By: Jessica Miller
-Date: 2023-01-30
+Party A: IBM Corporation
+By: Christopher Harris
+Date: 2023-02-22
 
-Party B: Amazon.com Inc.
-By: James Brown
-Date: 2023-01-30
+Party B: Google LLC
+By: Michael Chen
+Date: 2023-02-22

@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0031
 
-This Service Agreement (the 'Agreement') is entered into on 2023-02-13
-between NVIDIA Corporation ('Party A'), represented by David Wilson,
-and Intel Corporation ('Party B'), represented by James Brown.
+This Service Agreement (the 'Agreement') is entered into on 2024-08-20
+between Salesforce Inc. ('Party A'), represented by Jessica Miller,
+and Netflix Inc. ('Party B'), represented by Michelle Robinson.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,11 +14,11 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $1,000,000 for services rendered.
+Party A shall pay Party B a total fee of $250,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-02-13 and continue until 2025-09-08
+This Agreement shall commence on 2024-08-20 and continue until 2025-06-30
 unless earlier terminated as provided herein. This contract may be terminated with 45 days notice to the other party.
 
 4. CONFIDENTIALITY
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: NVIDIA Corporation
-By: David Wilson
-Date: 2023-02-13
+Party A: Salesforce Inc.
+By: Jessica Miller
+Date: 2024-08-20
 
-Party B: Intel Corporation
-By: James Brown
-Date: 2023-02-13
+Party B: Netflix Inc.
+By: Michelle Robinson
+Date: 2024-08-20

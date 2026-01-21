@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0086
 
-This Service Agreement (the 'Agreement') is entered into on 2023-05-19
-between Google LLC ('Party A'), represented by Thomas Lee,
-and Netflix Inc. ('Party B'), represented by Michael Chen.
+This Service Agreement (the 'Agreement') is entered into on 2023-09-07
+between Meta Platforms Inc. ('Party A'), represented by Michelle Robinson,
+and Oracle Corporation ('Party B'), represented by Sarah Johnson.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,11 +14,11 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $100,000 for services rendered.
+Party A shall pay Party B a total fee of $150,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2023-05-19 and continue until 2026-03-15
+This Agreement shall commence on 2023-09-07 and continue until 2025-05-20
 unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
 
 4. CONFIDENTIALITY
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Google LLC
-By: Thomas Lee
-Date: 2023-05-19
+Party A: Meta Platforms Inc.
+By: Michelle Robinson
+Date: 2023-09-07
 
-Party B: Netflix Inc.
-By: Michael Chen
-Date: 2023-05-19
+Party B: Oracle Corporation
+By: Sarah Johnson
+Date: 2023-09-07

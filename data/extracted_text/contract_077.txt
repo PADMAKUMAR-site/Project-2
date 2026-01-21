@@ -1,8 +1,8 @@
 SERVICE AGREEMENT #2024-0077
 
-This Service Agreement (the 'Agreement') is entered into on 2024-09-14
-between Intel Corporation ('Party A'), represented by Emily Davis,
-and IBM Corporation ('Party B'), represented by Thomas Lee.
+This Service Agreement (the 'Agreement') is entered into on 2024-09-16
+between Oracle Corporation ('Party A'), represented by David Wilson,
+and Google LLC ('Party B'), represented by William Jones.
 
 WHEREAS, Party A desires to engage Party B to provide certain services;
 and WHEREAS, Party B agrees to provide such services under the terms herein.
@@ -14,12 +14,12 @@ the parties agree as follows:
 Party B shall provide consulting and advisory services as detailed in Schedule A.
 
 2. COMPENSATION
-Party A shall pay Party B a total fee of $150,000 for services rendered.
+Party A shall pay Party B a total fee of $500,000 for services rendered.
 Payment shall be made in accordance with the payment schedule in Schedule B.
 
 3. TERM AND TERMINATION
-This Agreement shall commence on 2024-09-14 and continue until 2026-03-07
-unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
+This Agreement shall commence on 2024-09-16 and continue until 2025-12-20
+unless earlier terminated as provided herein. Either party may terminate this agreement with 30 days written notice.
 
 4. CONFIDENTIALITY
 Both parties agree to maintain confidentiality of all proprietary information
@@ -31,10 +31,10 @@ This Agreement shall be governed by the laws of the State of California.
 IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
 first written above.
 
-Party A: Intel Corporation
-By: Emily Davis
-Date: 2024-09-14
+Party A: Oracle Corporation
+By: David Wilson
+Date: 2024-09-16
 
-Party B: IBM Corporation
-By: Thomas Lee
-Date: 2024-09-14
+Party B: Google LLC
+By: William Jones
+Date: 2024-09-16
