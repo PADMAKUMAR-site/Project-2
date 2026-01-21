@@ -1,0 +1,40 @@
+SERVICE AGREEMENT #2024-0082
+
+This Service Agreement (the 'Agreement') is entered into on 2023-01-02
+between Cisco Systems Inc. ('Party A'), represented by Maria Garcia,
+and Netflix Inc. ('Party B'), represented by Lisa Taylor.
+
+WHEREAS, Party A desires to engage Party B to provide certain services;
+and WHEREAS, Party B agrees to provide such services under the terms herein.
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein,
+the parties agree as follows:
+
+1. SCOPE OF SERVICES
+Party B shall provide consulting and advisory services as detailed in Schedule A.
+
+2. COMPENSATION
+Party A shall pay Party B a total fee of $250,000 for services rendered.
+Payment shall be made in accordance with the payment schedule in Schedule B.
+
+3. TERM AND TERMINATION
+This Agreement shall commence on 2023-01-02 and continue until 2025-08-12
+unless earlier terminated as provided herein. Termination clause: Either party may terminate upon 90 days written notice.
+
+4. CONFIDENTIALITY
+Both parties agree to maintain confidentiality of all proprietary information
+disclosed during the term of this Agreement.
+
+5. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of California.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+Party A: Cisco Systems Inc.
+By: Maria Garcia
+Date: 2023-01-02
+
+Party B: Netflix Inc.
+By: Lisa Taylor
+Date: 2023-01-02

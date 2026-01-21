@@ -1,0 +1,40 @@
+SERVICE AGREEMENT #2024-0028
+
+This Service Agreement (the 'Agreement') is entered into on 2024-07-17
+between Netflix Inc. ('Party A'), represented by Lisa Taylor,
+and Salesforce Inc. ('Party B'), represented by John Smith.
+
+WHEREAS, Party A desires to engage Party B to provide certain services;
+and WHEREAS, Party B agrees to provide such services under the terms herein.
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein,
+the parties agree as follows:
+
+1. SCOPE OF SERVICES
+Party B shall provide consulting and advisory services as detailed in Schedule A.
+
+2. COMPENSATION
+Party A shall pay Party B a total fee of $150,000 for services rendered.
+Payment shall be made in accordance with the payment schedule in Schedule B.
+
+3. TERM AND TERMINATION
+This Agreement shall commence on 2024-07-17 and continue until 2026-11-16
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
+
+4. CONFIDENTIALITY
+Both parties agree to maintain confidentiality of all proprietary information
+disclosed during the term of this Agreement.
+
+5. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of California.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+Party A: Netflix Inc.
+By: Lisa Taylor
+Date: 2024-07-17
+
+Party B: Salesforce Inc.
+By: John Smith
+Date: 2024-07-17

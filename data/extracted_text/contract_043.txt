@@ -1,0 +1,40 @@
+SERVICE AGREEMENT #2024-0043
+
+This Service Agreement (the 'Agreement') is entered into on 2023-12-30
+between Apple Inc. ('Party A'), represented by Michael Chen,
+and Meta Platforms Inc. ('Party B'), represented by Jessica Miller.
+
+WHEREAS, Party A desires to engage Party B to provide certain services;
+and WHEREAS, Party B agrees to provide such services under the terms herein.
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein,
+the parties agree as follows:
+
+1. SCOPE OF SERVICES
+Party B shall provide consulting and advisory services as detailed in Schedule A.
+
+2. COMPENSATION
+Party A shall pay Party B a total fee of $150,000 for services rendered.
+Payment shall be made in accordance with the payment schedule in Schedule B.
+
+3. TERM AND TERMINATION
+This Agreement shall commence on 2023-12-30 and continue until 2026-09-28
+unless earlier terminated as provided herein. This agreement may be terminated by either party with 60 days prior written notice.
+
+4. CONFIDENTIALITY
+Both parties agree to maintain confidentiality of all proprietary information
+disclosed during the term of this Agreement.
+
+5. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of California.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
+
+Party A: Apple Inc.
+By: Michael Chen
+Date: 2023-12-30
+
+Party B: Meta Platforms Inc.
+By: Jessica Miller
+Date: 2023-12-30
