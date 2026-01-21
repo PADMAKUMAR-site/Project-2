@@ -1,402 +1,402 @@
 {
   "contract_001.pdf": {
-    "text_length": 1432,
-    "output_file": "data/extracted_text/contract_001.txt"
+    "text_length": 1434,
+    "output_file": "data/extracted_text\\contract_001.txt"
   },
   "contract_002.pdf": {
-    "text_length": 1427,
-    "output_file": "data/extracted_text/contract_002.txt"
+    "text_length": 1437,
+    "output_file": "data/extracted_text\\contract_002.txt"
   },
   "contract_003.pdf": {
-    "text_length": 1446,
-    "output_file": "data/extracted_text/contract_003.txt"
+    "text_length": 1432,
+    "output_file": "data/extracted_text\\contract_003.txt"
   },
   "contract_004.pdf": {
-    "text_length": 1455,
-    "output_file": "data/extracted_text/contract_004.txt"
+    "text_length": 1439,
+    "output_file": "data/extracted_text\\contract_004.txt"
   },
   "contract_005.pdf": {
-    "text_length": 1427,
-    "output_file": "data/extracted_text/contract_005.txt"
+    "text_length": 1413,
+    "output_file": "data/extracted_text\\contract_005.txt"
   },
   "contract_006.pdf": {
-    "text_length": 1431,
-    "output_file": "data/extracted_text/contract_006.txt"
+    "text_length": 1416,
+    "output_file": "data/extracted_text\\contract_006.txt"
   },
   "contract_007.pdf": {
-    "text_length": 1445,
-    "output_file": "data/extracted_text/contract_007.txt"
+    "text_length": 1437,
+    "output_file": "data/extracted_text\\contract_007.txt"
   },
   "contract_008.pdf": {
-    "text_length": 1412,
-    "output_file": "data/extracted_text/contract_008.txt"
+    "text_length": 1431,
+    "output_file": "data/extracted_text\\contract_008.txt"
   },
   "contract_009.pdf": {
-    "text_length": 1426,
-    "output_file": "data/extracted_text/contract_009.txt"
+    "text_length": 1449,
+    "output_file": "data/extracted_text\\contract_009.txt"
   },
   "contract_010.pdf": {
-    "text_length": 1451,
-    "output_file": "data/extracted_text/contract_010.txt"
+    "text_length": 1431,
+    "output_file": "data/extracted_text\\contract_010.txt"
   },
   "contract_011.pdf": {
-    "text_length": 1431,
-    "output_file": "data/extracted_text/contract_011.txt"
+    "text_length": 1450,
+    "output_file": "data/extracted_text\\contract_011.txt"
   },
   "contract_012.pdf": {
-    "text_length": 1418,
-    "output_file": "data/extracted_text/contract_012.txt"
+    "text_length": 1459,
+    "output_file": "data/extracted_text\\contract_012.txt"
   },
   "contract_013.pdf": {
-    "text_length": 1425,
-    "output_file": "data/extracted_text/contract_013.txt"
+    "text_length": 1411,
+    "output_file": "data/extracted_text\\contract_013.txt"
   },
   "contract_014.pdf": {
-    "text_length": 1422,
-    "output_file": "data/extracted_text/contract_014.txt"
+    "text_length": 1459,
+    "output_file": "data/extracted_text\\contract_014.txt"
   },
   "contract_015.pdf": {
-    "text_length": 1436,
-    "output_file": "data/extracted_text/contract_015.txt"
+    "text_length": 1439,
+    "output_file": "data/extracted_text\\contract_015.txt"
   },
   "contract_016.pdf": {
-    "text_length": 1427,
-    "output_file": "data/extracted_text/contract_016.txt"
+    "text_length": 1439,
+    "output_file": "data/extracted_text\\contract_016.txt"
   },
   "contract_017.pdf": {
-    "text_length": 1458,
-    "output_file": "data/extracted_text/contract_017.txt"
+    "text_length": 1440,
+    "output_file": "data/extracted_text\\contract_017.txt"
   },
   "contract_018.pdf": {
-    "text_length": 1421,
-    "output_file": "data/extracted_text/contract_018.txt"
+    "text_length": 1430,
+    "output_file": "data/extracted_text\\contract_018.txt"
   },
   "contract_019.pdf": {
-    "text_length": 1438,
-    "output_file": "data/extracted_text/contract_019.txt"
+    "text_length": 1448,
+    "output_file": "data/extracted_text\\contract_019.txt"
   },
   "contract_020.pdf": {
-    "text_length": 1423,
-    "output_file": "data/extracted_text/contract_020.txt"
+    "text_length": 1444,
+    "output_file": "data/extracted_text\\contract_020.txt"
   },
   "contract_021.pdf": {
-    "text_length": 1448,
-    "output_file": "data/extracted_text/contract_021.txt"
+    "text_length": 1450,
+    "output_file": "data/extracted_text\\contract_021.txt"
   },
   "contract_022.pdf": {
-    "text_length": 1431,
-    "output_file": "data/extracted_text/contract_022.txt"
+    "text_length": 1441,
+    "output_file": "data/extracted_text\\contract_022.txt"
   },
   "contract_023.pdf": {
-    "text_length": 1429,
-    "output_file": "data/extracted_text/contract_023.txt"
+    "text_length": 1442,
+    "output_file": "data/extracted_text\\contract_023.txt"
   },
   "contract_024.pdf": {
-    "text_length": 1413,
-    "output_file": "data/extracted_text/contract_024.txt"
+    "text_length": 1460,
+    "output_file": "data/extracted_text\\contract_024.txt"
   },
   "contract_025.pdf": {
-    "text_length": 1427,
-    "output_file": "data/extracted_text/contract_025.txt"
+    "text_length": 1419,
+    "output_file": "data/extracted_text\\contract_025.txt"
   },
   "contract_026.pdf": {
-    "text_length": 1459,
-    "output_file": "data/extracted_text/contract_026.txt"
+    "text_length": 1433,
+    "output_file": "data/extracted_text\\contract_026.txt"
   },
   "contract_027.pdf": {
-    "text_length": 1422,
-    "output_file": "data/extracted_text/contract_027.txt"
+    "text_length": 1435,
+    "output_file": "data/extracted_text\\contract_027.txt"
   },
   "contract_028.pdf": {
-    "text_length": 1425,
-    "output_file": "data/extracted_text/contract_028.txt"
+    "text_length": 1450,
+    "output_file": "data/extracted_text\\contract_028.txt"
   },
   "contract_029.pdf": {
-    "text_length": 1445,
-    "output_file": "data/extracted_text/contract_029.txt"
+    "text_length": 1429,
+    "output_file": "data/extracted_text\\contract_029.txt"
   },
   "contract_030.pdf": {
-    "text_length": 1433,
-    "output_file": "data/extracted_text/contract_030.txt"
+    "text_length": 1449,
+    "output_file": "data/extracted_text\\contract_030.txt"
   },
   "contract_031.pdf": {
-    "text_length": 1435,
-    "output_file": "data/extracted_text/contract_031.txt"
+    "text_length": 1433,
+    "output_file": "data/extracted_text\\contract_031.txt"
   },
   "contract_032.pdf": {
-    "text_length": 1435,
-    "output_file": "data/extracted_text/contract_032.txt"
+    "text_length": 1447,
+    "output_file": "data/extracted_text\\contract_032.txt"
   },
   "contract_033.pdf": {
-    "text_length": 1433,
-    "output_file": "data/extracted_text/contract_033.txt"
+    "text_length": 1415,
+    "output_file": "data/extracted_text\\contract_033.txt"
   },
   "contract_034.pdf": {
-    "text_length": 1450,
-    "output_file": "data/extracted_text/contract_034.txt"
+    "text_length": 1438,
+    "output_file": "data/extracted_text\\contract_034.txt"
   },
   "contract_035.pdf": {
-    "text_length": 1438,
-    "output_file": "data/extracted_text/contract_035.txt"
+    "text_length": 1439,
+    "output_file": "data/extracted_text\\contract_035.txt"
   },
   "contract_036.pdf": {
-    "text_length": 1442,
-    "output_file": "data/extracted_text/contract_036.txt"
+    "text_length": 1418,
+    "output_file": "data/extracted_text\\contract_036.txt"
   },
   "contract_037.pdf": {
-    "text_length": 1429,
-    "output_file": "data/extracted_text/contract_037.txt"
+    "text_length": 1430,
+    "output_file": "data/extracted_text\\contract_037.txt"
   },
   "contract_038.pdf": {
-    "text_length": 1448,
-    "output_file": "data/extracted_text/contract_038.txt"
+    "text_length": 1443,
+    "output_file": "data/extracted_text\\contract_038.txt"
   },
   "contract_039.pdf": {
-    "text_length": 1425,
-    "output_file": "data/extracted_text/contract_039.txt"
+    "text_length": 1414,
+    "output_file": "data/extracted_text\\contract_039.txt"
   },
   "contract_040.pdf": {
-    "text_length": 1448,
-    "output_file": "data/extracted_text/contract_040.txt"
+    "text_length": 1430,
+    "output_file": "data/extracted_text\\contract_040.txt"
   },
   "contract_041.pdf": {
-    "text_length": 1442,
-    "output_file": "data/extracted_text/contract_041.txt"
+    "text_length": 1425,
+    "output_file": "data/extracted_text\\contract_041.txt"
   },
   "contract_042.pdf": {
-    "text_length": 1453,
-    "output_file": "data/extracted_text/contract_042.txt"
+    "text_length": 1420,
+    "output_file": "data/extracted_text\\contract_042.txt"
   },
   "contract_043.pdf": {
-    "text_length": 1439,
-    "output_file": "data/extracted_text/contract_043.txt"
+    "text_length": 1447,
+    "output_file": "data/extracted_text\\contract_043.txt"
   },
   "contract_044.pdf": {
-    "text_length": 1449,
-    "output_file": "data/extracted_text/contract_044.txt"
+    "text_length": 1412,
+    "output_file": "data/extracted_text\\contract_044.txt"
   },
   "contract_045.pdf": {
-    "text_length": 1435,
-    "output_file": "data/extracted_text/contract_045.txt"
+    "text_length": 1430,
+    "output_file": "data/extracted_text\\contract_045.txt"
   },
   "contract_046.pdf": {
-    "text_length": 1421,
-    "output_file": "data/extracted_text/contract_046.txt"
+    "text_length": 1440,
+    "output_file": "data/extracted_text\\contract_046.txt"
   },
   "contract_047.pdf": {
-    "text_length": 1441,
-    "output_file": "data/extracted_text/contract_047.txt"
+    "text_length": 1444,
+    "output_file": "data/extracted_text\\contract_047.txt"
   },
   "contract_048.pdf": {
-    "text_length": 1444,
-    "output_file": "data/extracted_text/contract_048.txt"
+    "text_length": 1451,
+    "output_file": "data/extracted_text\\contract_048.txt"
   },
   "contract_049.pdf": {
-    "text_length": 1437,
-    "output_file": "data/extracted_text/contract_049.txt"
+    "text_length": 1439,
+    "output_file": "data/extracted_text\\contract_049.txt"
   },
   "contract_050.pdf": {
-    "text_length": 1446,
-    "output_file": "data/extracted_text/contract_050.txt"
+    "text_length": 1436,
+    "output_file": "data/extracted_text\\contract_050.txt"
   },
   "contract_051.pdf": {
-    "text_length": 1432,
-    "output_file": "data/extracted_text/contract_051.txt"
+    "text_length": 1437,
+    "output_file": "data/extracted_text\\contract_051.txt"
   },
   "contract_052.pdf": {
-    "text_length": 1425,
-    "output_file": "data/extracted_text/contract_052.txt"
+    "text_length": 1446,
+    "output_file": "data/extracted_text\\contract_052.txt"
   },
   "contract_053.pdf": {
-    "text_length": 1451,
-    "output_file": "data/extracted_text/contract_053.txt"
+    "text_length": 1449,
+    "output_file": "data/extracted_text\\contract_053.txt"
   },
   "contract_054.pdf": {
-    "text_length": 1439,
-    "output_file": "data/extracted_text/contract_054.txt"
+    "text_length": 1435,
+    "output_file": "data/extracted_text\\contract_054.txt"
   },
   "contract_055.pdf": {
-    "text_length": 1435,
-    "output_file": "data/extracted_text/contract_055.txt"
+    "text_length": 1437,
+    "output_file": "data/extracted_text\\contract_055.txt"
   },
   "contract_056.pdf": {
-    "text_length": 1409,
-    "output_file": "data/extracted_text/contract_056.txt"
+    "text_length": 1422,
+    "output_file": "data/extracted_text\\contract_056.txt"
   },
   "contract_057.pdf": {
-    "text_length": 1435,
-    "output_file": "data/extracted_text/contract_057.txt"
+    "text_length": 1426,
+    "output_file": "data/extracted_text\\contract_057.txt"
   },
   "contract_058.pdf": {
-    "text_length": 1445,
-    "output_file": "data/extracted_text/contract_058.txt"
+    "text_length": 1427,
+    "output_file": "data/extracted_text\\contract_058.txt"
   },
   "contract_059.pdf": {
-    "text_length": 1433,
-    "output_file": "data/extracted_text/contract_059.txt"
+    "text_length": 1425,
+    "output_file": "data/extracted_text\\contract_059.txt"
   },
   "contract_060.pdf": {
-    "text_length": 1454,
-    "output_file": "data/extracted_text/contract_060.txt"
+    "text_length": 1445,
+    "output_file": "data/extracted_text\\contract_060.txt"
   },
   "contract_061.pdf": {
-    "text_length": 1420,
-    "output_file": "data/extracted_text/contract_061.txt"
+    "text_length": 1437,
+    "output_file": "data/extracted_text\\contract_061.txt"
   },
   "contract_062.pdf": {
-    "text_length": 1418,
-    "output_file": "data/extracted_text/contract_062.txt"
+    "text_length": 1417,
+    "output_file": "data/extracted_text\\contract_062.txt"
   },
   "contract_063.pdf": {
-    "text_length": 1446,
-    "output_file": "data/extracted_text/contract_063.txt"
+    "text_length": 1455,
+    "output_file": "data/extracted_text\\contract_063.txt"
   },
   "contract_064.pdf": {
-    "text_length": 1429,
-    "output_file": "data/extracted_text/contract_064.txt"
+    "text_length": 1451,
+    "output_file": "data/extracted_text\\contract_064.txt"
   },
   "contract_065.pdf": {
-    "text_length": 1435,
-    "output_file": "data/extracted_text/contract_065.txt"
+    "text_length": 1443,
+    "output_file": "data/extracted_text\\contract_065.txt"
   },
   "contract_066.pdf": {
-    "text_length": 1437,
-    "output_file": "data/extracted_text/contract_066.txt"
+    "text_length": 1442,
+    "output_file": "data/extracted_text\\contract_066.txt"
   },
   "contract_067.pdf": {
-    "text_length": 1434,
-    "output_file": "data/extracted_text/contract_067.txt"
+    "text_length": 1421,
+    "output_file": "data/extracted_text\\contract_067.txt"
   },
   "contract_068.pdf": {
-    "text_length": 1441,
-    "output_file": "data/extracted_text/contract_068.txt"
+    "text_length": 1424,
+    "output_file": "data/extracted_text\\contract_068.txt"
   },
   "contract_069.pdf": {
     "text_length": 1438,
-    "output_file": "data/extracted_text/contract_069.txt"
+    "output_file": "data/extracted_text\\contract_069.txt"
   },
   "contract_070.pdf": {
-    "text_length": 1448,
-    "output_file": "data/extracted_text/contract_070.txt"
+    "text_length": 1462,
+    "output_file": "data/extracted_text\\contract_070.txt"
   },
   "contract_071.pdf": {
-    "text_length": 1442,
-    "output_file": "data/extracted_text/contract_071.txt"
+    "text_length": 1436,
+    "output_file": "data/extracted_text\\contract_071.txt"
   },
   "contract_072.pdf": {
-    "text_length": 1416,
-    "output_file": "data/extracted_text/contract_072.txt"
+    "text_length": 1457,
+    "output_file": "data/extracted_text\\contract_072.txt"
   },
   "contract_073.pdf": {
-    "text_length": 1447,
-    "output_file": "data/extracted_text/contract_073.txt"
+    "text_length": 1438,
+    "output_file": "data/extracted_text\\contract_073.txt"
   },
   "contract_074.pdf": {
-    "text_length": 1428,
-    "output_file": "data/extracted_text/contract_074.txt"
+    "text_length": 1431,
+    "output_file": "data/extracted_text\\contract_074.txt"
   },
   "contract_075.pdf": {
     "text_length": 1424,
-    "output_file": "data/extracted_text/contract_075.txt"
+    "output_file": "data/extracted_text\\contract_075.txt"
   },
   "contract_076.pdf": {
-    "text_length": 1433,
-    "output_file": "data/extracted_text/contract_076.txt"
+    "text_length": 1425,
+    "output_file": "data/extracted_text\\contract_076.txt"
   },
   "contract_077.pdf": {
-    "text_length": 1427,
-    "output_file": "data/extracted_text/contract_077.txt"
+    "text_length": 1422,
+    "output_file": "data/extracted_text\\contract_077.txt"
   },
   "contract_078.pdf": {
-    "text_length": 1441,
-    "output_file": "data/extracted_text/contract_078.txt"
+    "text_length": 1429,
+    "output_file": "data/extracted_text\\contract_078.txt"
   },
   "contract_079.pdf": {
-    "text_length": 1441,
-    "output_file": "data/extracted_text/contract_079.txt"
+    "text_length": 1439,
+    "output_file": "data/extracted_text\\contract_079.txt"
   },
   "contract_080.pdf": {
     "text_length": 1433,
-    "output_file": "data/extracted_text/contract_080.txt"
+    "output_file": "data/extracted_text\\contract_080.txt"
   },
   "contract_081.pdf": {
-    "text_length": 1424,
-    "output_file": "data/extracted_text/contract_081.txt"
+    "text_length": 1449,
+    "output_file": "data/extracted_text\\contract_081.txt"
   },
   "contract_082.pdf": {
-    "text_length": 1427,
-    "output_file": "data/extracted_text/contract_082.txt"
+    "text_length": 1416,
+    "output_file": "data/extracted_text\\contract_082.txt"
   },
   "contract_083.pdf": {
-    "text_length": 1429,
-    "output_file": "data/extracted_text/contract_083.txt"
+    "text_length": 1438,
+    "output_file": "data/extracted_text\\contract_083.txt"
   },
   "contract_084.pdf": {
-    "text_length": 1451,
-    "output_file": "data/extracted_text/contract_084.txt"
+    "text_length": 1454,
+    "output_file": "data/extracted_text\\contract_084.txt"
   },
   "contract_085.pdf": {
-    "text_length": 1439,
-    "output_file": "data/extracted_text/contract_085.txt"
+    "text_length": 1438,
+    "output_file": "data/extracted_text\\contract_085.txt"
   },
   "contract_086.pdf": {
-    "text_length": 1409,
-    "output_file": "data/extracted_text/contract_086.txt"
+    "text_length": 1455,
+    "output_file": "data/extracted_text\\contract_086.txt"
   },
   "contract_087.pdf": {
-    "text_length": 1416,
-    "output_file": "data/extracted_text/contract_087.txt"
+    "text_length": 1435,
+    "output_file": "data/extracted_text\\contract_087.txt"
   },
   "contract_088.pdf": {
-    "text_length": 1433,
-    "output_file": "data/extracted_text/contract_088.txt"
+    "text_length": 1421,
+    "output_file": "data/extracted_text\\contract_088.txt"
   },
   "contract_089.pdf": {
-    "text_length": 1449,
-    "output_file": "data/extracted_text/contract_089.txt"
+    "text_length": 1402,
+    "output_file": "data/extracted_text\\contract_089.txt"
   },
   "contract_090.pdf": {
-    "text_length": 1439,
-    "output_file": "data/extracted_text/contract_090.txt"
+    "text_length": 1446,
+    "output_file": "data/extracted_text\\contract_090.txt"
   },
   "contract_091.pdf": {
-    "text_length": 1432,
-    "output_file": "data/extracted_text/contract_091.txt"
+    "text_length": 1429,
+    "output_file": "data/extracted_text\\contract_091.txt"
   },
   "contract_092.pdf": {
-    "text_length": 1429,
-    "output_file": "data/extracted_text/contract_092.txt"
+    "text_length": 1439,
+    "output_file": "data/extracted_text\\contract_092.txt"
   },
   "contract_093.pdf": {
-    "text_length": 1448,
-    "output_file": "data/extracted_text/contract_093.txt"
+    "text_length": 1406,
+    "output_file": "data/extracted_text\\contract_093.txt"
   },
   "contract_094.pdf": {
-    "text_length": 1457,
-    "output_file": "data/extracted_text/contract_094.txt"
+    "text_length": 1432,
+    "output_file": "data/extracted_text\\contract_094.txt"
   },
   "contract_095.pdf": {
-    "text_length": 1437,
-    "output_file": "data/extracted_text/contract_095.txt"
+    "text_length": 1444,
+    "output_file": "data/extracted_text\\contract_095.txt"
   },
   "contract_096.pdf": {
-    "text_length": 1433,
-    "output_file": "data/extracted_text/contract_096.txt"
+    "text_length": 1442,
+    "output_file": "data/extracted_text\\contract_096.txt"
   },
   "contract_097.pdf": {
     "text_length": 1423,
-    "output_file": "data/extracted_text/contract_097.txt"
+    "output_file": "data/extracted_text\\contract_097.txt"
   },
   "contract_098.pdf": {
-    "text_length": 1433,
-    "output_file": "data/extracted_text/contract_098.txt"
+    "text_length": 1437,
+    "output_file": "data/extracted_text\\contract_098.txt"
   },
   "contract_099.pdf": {
-    "text_length": 1441,
-    "output_file": "data/extracted_text/contract_099.txt"
+    "text_length": 1452,
+    "output_file": "data/extracted_text\\contract_099.txt"
   },
   "contract_100.pdf": {
-    "text_length": 1443,
-    "output_file": "data/extracted_text/contract_100.txt"
+    "text_length": 1427,
+    "output_file": "data/extracted_text\\contract_100.txt"
   }
 }
