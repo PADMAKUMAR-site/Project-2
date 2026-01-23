@@ -311,7 +311,7 @@ def main():
     print(f"  • Trained on: {model.stats['documents_trained']} documents")
     print(f"  • Learned entities: {model.stats['entities_learned']}")
     print("\nModel saved and ready to use!")
-    print("Next step: Week 3 - Add validation rules (Venkat)")
+    
 
 if __name__ == "__main__":
     main()
