@@ -250,7 +250,7 @@ def main():
     """Main training function"""
     
     print("="*60)
-    print("WEEK 2: TRAIN NER MODEL FOR LEGAL DOCUMENTS")
+    print("MODEL TRAINING")
     print("="*60)
     
     # Initialize model
