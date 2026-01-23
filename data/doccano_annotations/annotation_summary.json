@@ -1,0 +1,19 @@
+{
+  "total_documents": 100,
+  "total_entities": 127,
+  "entity_counts": {
+    "DATE": 0,
+    "MONEY": 8,
+    "ORG": 46,
+    "PERSON": 54,
+    "TERMINATION": 19
+  },
+  "format": "Doccano JSONL",
+  "entity_labels": [
+    "DATE",
+    "MONEY",
+    "ORG",
+    "PERSON",
+    "TERMINATION"
+  ]
+}
