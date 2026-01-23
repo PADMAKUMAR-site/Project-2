@@ -304,7 +304,7 @@ def main():
     print(f"\n✓ Metrics saved to: {metrics_file}")
     
     print("\n" + "="*60)
-    print("WEEK 2 COMPLETE! ✓")
+    print("RESULTS! ✓")
     print("="*60)
     print(f"\nModel Performance:")
     print(f"  • F1-Score: {f1_score:.2%}")
